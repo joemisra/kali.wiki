@@ -105,7 +105,7 @@ Sin is a waveshaper:
 M1: Threshold   
 M2: L+R Gain   
 
-Satch is a digital saturation algorithm that has quite a lot of gain.
+Satch is a digital saturation algorithm that has quite a lot of gain and over the top feedback.
 
 ### Diode
 M1: Threshold   
@@ -136,6 +136,32 @@ Fold is a wavefolder:
 Normally the feedback path only has a FIR cutoff filter in it. If you would like to experiment with putting analog filters or any other sort of modules in the feedback path, this is where to do it.
 
 Left In -> Basic Delay but Mono -> Left Out -> YOUR FEEDBACK PATH HERE -> Right In -> Wet + Dry -> Right Out
+
+
+### CV Out Modes
+
+## Sync
+
+LFO ADJ: Unused.
+
+## Sample & Hold
+
+LFO ADJ: Slew rate.
+
+## Track & Hold
+
+LFO ADJ: Unused.
+
+## Oscillator
+
+Audio rate modulators; CV outputs are 12-bit and low passed filter, so crunchy, but capable of fm etc.
+
+LFO ADJ: Unused.
+
+## Envelope Follower
+
+LFO ADJ: Unused.
+
 
 ## TODO
 
