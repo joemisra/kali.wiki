@@ -17,17 +17,17 @@ Kali expects a range of 0v to 5v, you can think of this as 0% to 100% of a param
 
 The 8 knobs in the center of are attenuators, they will reduce the amplification of any CV input and they are normalled to 5v (So by default, 0% to 100%). 
 
-META 1
-META 2
-LFO RATE (MULTIPLIER)
-LEFT DELAY TIME
-RIGHT DELAY TIME
-CUTOFF
-FEEDBACK
-MIX
-
-LFO
-DELAY
+META 1  
+META 2  
+LFO RATE (MULTIPLIER)  
+LEFT DELAY TIME  
+RIGHT DELAY TIME  
+CUTOFF  
+FEEDBACK  
+MIX  
+  
+LFO  
+DELAY  
 
 THE OLED
 
@@ -39,21 +39,19 @@ Knob positions are stored for each mode and submode as you are editing, and will
 
 ## Basic
 ### Basic & Ping-Pong
-M1: Fine Time Adjust
+M1: Fine Time Adjust  
+M2: Sharp Time Divider
 
-M2: Sharp Time Divider (Divides L Time and R Time by a whole number).
-
-M1 and M2 change delay time independently of the master l/r times other parts of kali use.
+M1 and M2 change delay time independently of the master l/r times other parts of kali use.  
+"Sharp Time Divider" Divides L Time and R Time by a whole number, with no smoothing - note that because of this it has a risk of introducing clicks while it is being adjusted or modulated.
 
 ### Water (Warbly Modulated Delay)
-M1:
-
+M1:  
 M2:
 
 
 ### Fire (M/S Delay)
-M1: Stereo Width
-
+M1: Stereo Width  
 M2: Sharp Time Divider
 
 L Time and R time become M Time and S Time. This effect works best with stereo inputs.
