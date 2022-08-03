@@ -8,7 +8,7 @@ Initially, the focus for Kali was this: These two sections are synchronized, wit
 
 ## Specs
 
-Kali is built around an ElectroSmith daisy patch submodule + an external DAC to expand CV outs.
+Kali is built around an [Electrosmith Daisy Patch Submodule](https://www.electro-smith.com/daisy/patch-sm), an embedded development platform (STM32 H7 @ 480mhz) with a high fidelity PCM3060 codec.
 
 Audio input/output is 48000khz @ 24-bit, internally 32-bit.
 
