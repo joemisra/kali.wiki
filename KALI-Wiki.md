@@ -17,7 +17,7 @@ Kali expects a range of 0v to 5v, you can think of this as 0% to 100% of a param
 
 The 8 knobs in the center of are attenuators, they will reduce the amplification of any CV input and they are normalled to 5v (So by default, 0% to 100%). 
 
-**CV & KNOB**  
+### CV & KNOB  
 
 META 1  
 META 2  
@@ -28,17 +28,22 @@ CUTOFF
 FEEDBACK  
 MIX  
 
-**KNOB ONLY**  
+### KNOB ONLY  
 
 LFO ADJUST
 DELAY ADJUST
 
-**TRIGGER/GATE IN & BUTTON**. 
+### TRIGGER/GATE IN & BUTTON
 
 SYNC IN  
 FREEZE IN  
 
+Input and button are linked.
+
+### ALSO
+
 OLED + ENCODERS
+MIDI IN/OUT
 
 # FX Modes
 
