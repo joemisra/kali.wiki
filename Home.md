@@ -106,16 +106,16 @@ Diode is a simple rectifier:
 
 
 ### Fold
-M1: Threshold
-M2: L+R Gain
+M1: Threshold   
+M2: L+R Gain  
 
 Fold is a wavefolder:
 
 
-`if (in > threshold || in < -threshold)`
-`{`
-     `out = fabs(fabs(fmod(in - threshold, threshold * 4)) - threshold * 2) - threshold;`
-`}`
+    `if (in > threshold || in < -threshold)`
+    `{`
+         `out = fabs(fabs(fmod(in - threshold, threshold * 4)) - threshold * 2) - threshold;`
+    `}`
 
 
 ### OD
