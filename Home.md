@@ -40,16 +40,23 @@ Knob positions are stored for each mode and submode as you are editing, and will
 ## Basic
 ### Basic & Ping-Pong
 M1: Fine Time Adjust
+
 M2: Sharp Time Divider (Divides L Time and R Time by a whole number).
 
 M1 and M2 change delay time independently of the master l/r times other parts of kali use.
 
 ### Water (Warbly Modulated Delay)
 M1:
+
 M2:
 
 
 ### Fire (M/S Delay)
+M1: Stereo Width
+
+M2: Sharp Time Divider
+
+L Time and R time become M Time and S Time. This effect works best with stereo inputs.
 
 ## Parvati (Grains)
 
@@ -58,15 +65,38 @@ M1: Modulation Rate
 M2: Modulation Amplification
 
 ### Parvati
+M1: Grain Speed (?)
+M2: Multiplier (?)
+
 ### Knives
+M1: Grain Speed (?)
+M2: Multiplier (?)
+
 ### Shards
+M1: Grain Speed (?)
+M2: Multiplier (?)
+
 ### Splat
+M1: Grain Speed (?)
+M2: Multiplier (?)
 
 ## Kali (Distortion)
 ### Sin
+M1: L Gain
+M2: R Gain
+
 ### Satch
+M1: Threshold
+M2: L+R Gain
+
 ### Diode
+M1: Threshold
+M2: L+R Gain
+
 ### Fold
+M1: Threshold
+M2: L+R Gain
+
 ### OD
 
 ## External Feedback Path
