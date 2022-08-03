@@ -33,7 +33,7 @@ THE OLED
 
 # FX Modes
 
-These modes use META 1 and META 2 for algorithm specific settings, all other controls serve the same function.
+These modes use META 1 and META 2 for algorithm specific settings, all other controls serve the same function unless noted otherwise.
 
 Knob positions are stored for each mode and submode as you are editing, and will be recalled. When you select a mode for the first time, positions are initialized to wherever knobs (or CV input) are set.
 
