@@ -1,4 +1,4 @@
-# Kali is the Boss of Time
+## Kali is the Boss of Time
 
 Kali does many things, but has two major sections.
 * 32-bit 48000khz Stereo Time Domain FX Processor
@@ -17,6 +17,8 @@ Kali expects a range of 0v to 5v, you can think of this as 0% to 100% of a param
 
 The 8 knobs in the center of are attenuators, they will reduce the amplification of any CV input and they are normalled to 5v (So by default, 0% to 100%). 
 
+**CV & KNOB**  
+
 META 1  
 META 2  
 LFO RATE (MULTIPLIER)  
@@ -25,11 +27,18 @@ RIGHT DELAY TIME
 CUTOFF  
 FEEDBACK  
 MIX  
-  
-LFO  
-DELAY  
 
-THE OLED
+**KNOB ONLY**  
+
+LFO ADJUST
+DELAY ADJUST
+
+**TRIGGER/GATE IN & BUTTON**. 
+
+SYNC IN  
+FREEZE IN  
+
+OLED + ENCODERS
 
 # FX Modes
 
