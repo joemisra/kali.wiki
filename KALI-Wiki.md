@@ -8,6 +8,8 @@ Initially, the focus for Kali was this: These two sections are synchronized, wit
 
 ## Specs
 
+Kali is built around an ElectroSmith daisy patch submodule + an external DAC to expand CV outs.
+
 Audio input/output is 48000khz @ 24-bit, internally 32-bit.
 
 Because of the generous SDRAM on the Daisy Patch Submodule, these delay lines have a maximum time of roughly 150 seconds per channel (we cap it at 10 seconds in most modes as that has proven to be a good general useful range, but this maximum can be changed).
