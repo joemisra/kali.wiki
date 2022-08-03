@@ -101,9 +101,9 @@ M2: L+R Gain
 
 Diode is a simple rectifier:
 
-`float diode(float in, float threshold) {`
-    `return in / (threshold + abs(in));`
-`}`
+
+`in / (threshold + abs(in))`
+
 
 ### Fold
 M1: Threshold
@@ -111,15 +111,12 @@ M2: L+R Gain
 
 Fold is a wavefolder:
 
-`        /* from musicdsp.org */`
-        `float foldback(float in, float threshold)`
-        `{`
-            `if (in > threshold || in < -threshold)`
-            `{`
-                `in = fabs(fabs(fmod(in - threshold, threshold * 4)) - threshold * 2) - threshold;`
-            `}`
-            `return in;`
-        `}`
+
+`if (in > threshold || in < -threshold)`
+`{`
+     `out = fabs(fabs(fmod(in - threshold, threshold * 4)) - threshold * 2) - threshold;`
+`}`
+
 
 ### OD
 
