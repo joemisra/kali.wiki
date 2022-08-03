@@ -53,63 +53,63 @@ Knob positions are stored for each mode and submode as you are editing, and will
 
 ## Basic
 ### Basic & Ping-Pong
-M1: Fine Time Adjust  
-M2: Sharp Time Divider
+M1: Fine Time Adjust   
+M2: Sharp Time Divider. 
 
 M1 and M2 change delay time independently of the master l/r times other parts of kali use.  
 "Sharp Time Divider" Divides L Time and R Time by a whole number, with no smoothing - note that because of this it has a risk of introducing clicks while it is being adjusted or modulated.
 
 ### Water (Warbly Modulated Delay)
-M1:  
-M2:
+M1:   
+M2:   
 
 
 ### Fire (M/S Delay)
-M1: Stereo Width  
-M2: Sharp Time Divider
+M1: Stereo Width   
+M2: Sharp Time Divider   
 
 L Time and R time become M Time and S Time. This effect works best with stereo inputs.
 
 ## Parvati (Grains)
 
 ### Chorus
-M1: Modulation Rate
-M2: Modulation Amplification
+M1: Modulation Rate   
+M2: Modulation Amplification   
 
 ### Parvati
-M1: Grain Speed (?)
-M2: Multiplier (?)
+M1: Grain Speed (?)   
+M2: Multiplier (?)   
 
 ### Knives
-M1: Grain Speed (?)
-M2: Multiplier (?)
+M1: Grain Speed (?)   
+M2: Multiplier (?)   
 
 ### Shards
-M1: Grain Speed (?)
-M2: Multiplier (?)
+M1: Grain Speed (?)   
+M2: Multiplier (?)   
 
 ### Splat
-M1: Grain Speed (?)
-M2: Multiplier (?)
+M1: Grain Speed (?)   
+M2: Multiplier (?)   
 
 ## Kali (Distortion)
 ### Sin
-M1: L Gain
-M2: R Gain
+M1: L Gain   
+M2: R Gain   
 
 Sin is a waveshaper:
 
 `sin(in * PI_F * 20.f * Meta)`
 
 ### Satch
-M1: Threshold
-M2: L+R Gain
+M1: Threshold   
+M2: L+R Gain   
 
 Satch is a digital saturation algorithm that has quite a lot of gain.
 
 ### Diode
-M1: Threshold
-M2: L+R Gain
+M1: Threshold   
+M2: L+R Gain   
 
 Diode is a simple rectifier:
 
@@ -119,10 +119,9 @@ Diode is a simple rectifier:
 
 ### Fold
 M1: Threshold   
-M2: L+R Gain  
+M2: L+R Gain   
 
 Fold is a wavefolder:
-
 
     `if (in > threshold || in < -threshold)`
     `{`
