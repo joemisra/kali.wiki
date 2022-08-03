@@ -94,8 +94,8 @@ M2: Multiplier (?)
 
 ## Kali (Distortion)
 ### Sin
-M1: L Gain   
-M2: R Gain   
+M1: L Amount   
+M2: R Amount   
 
 Sin is a waveshaper:
 
@@ -109,7 +109,7 @@ Satch is a digital saturation algorithm that has quite a lot of gain.
 
 ### Diode
 M1: Threshold   
-M2: L+R Gain   
+M2: L+R Gain (Post)   
 
 Diode is a simple rectifier:
 
@@ -119,7 +119,7 @@ Diode is a simple rectifier:
 
 ### Fold
 M1: Threshold   
-M2: L+R Gain   
+M2: L+R Gain (Post)   
 
 Fold is a wavefolder:
 
