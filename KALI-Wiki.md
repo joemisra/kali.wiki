@@ -82,9 +82,11 @@ L Time and R time become M Time and S Time. This effect works best with stereo i
 M1: Modulation Rate   
 M2: Modulation Amplification   
 
-### Parvati
+### Parvati (Submode)
 M1: Grain Speed (?)   
 M2: Multiplier (?)   
+
+Old school harmonizer / granular delay. 3 grains per channel running at slightly different speeds.
 
 ### Knives
 M1: Grain Speed (?)   
