@@ -140,9 +140,6 @@ Fold is a wavefolder:
          `out = fabs(fabs(fmod(in - threshold, threshold * 4)) - threshold * 2) - threshold;`
     `}`
 
-
-### OD
-
 ## External Feedback Path
 
 Normally the feedback path only has a FIR cutoff filter in it. If you would like to experiment with putting analog filters or any other sort of modules in the feedback path, this is where to do it.
@@ -203,8 +200,8 @@ Left side follows left audio input, and right side follows right audio input.
 
 ## TODO
 
-Breakdown of FX modes / submodes & their controls
-Breakdown of CV Out modes & their controls
+* Need screen graphics
+
 LFO Edit Page
 Options Page
 Freeze
