@@ -189,8 +189,9 @@ LFO ADJ: Unused.
 
 ## Envelope Follower
 
-LFO ADJ: Unused.
+LFO ADJ: Adjust Time*
 
+Left side follows left audio input, and right side follows right audio input.
 
 ## TODO
 
