@@ -10,7 +10,7 @@ Initially, the focus for Kali was this: These two sections are synchronized, wit
 
 Kali is built around an [Electrosmith Daisy Patch Submodule](https://www.electro-smith.com/daisy/patch-sm), an embedded development platform (STM32 H7 @ 480mhz) with a high fidelity PCM3060 codec.
 
-Audio input/output is 48000khz @ 24-bit, internally 32-bit.
+Audio input/output is 48000khz @ 24-bit, internally 32-bit (floating point).
 
 Because of the generous SDRAM on the Daisy Patch Submodule, these delay lines have a maximum time of roughly 150 seconds per channel (we cap it at 10 seconds in most modes as that has proven to be a good generally useful range, but this maximum can be changed).
 
@@ -152,17 +152,34 @@ Left In -> Basic Delay but Mono -> Left Out -> YOUR FEEDBACK PATH HERE -> Right 
 
 ### CV Out Modes
 
+For any mode that uses "typical" oscillators, the following shapes are available:
+
+* Sine
+* Triangle
+* Saw
+* Ramp
+* Square
+* Band-limited Triangle
+* Band-limited Saw
+* Band-limited Square
+
 ## Sync
 
 LFO ADJ: Unused.
+
+
 
 ## Sample & Hold
 
 LFO ADJ: Slew rate.
 
+This is a random source that is based on the ClockedNoise model in Mutable Instruments' Plaits.
+
 ## Track & Hold
 
-LFO ADJ: Unused.
+LFO ADJ: Hold Probability
+
+Track & Hold randomly holds the current value of whatever waveform is selected, then allows it through again.
 
 ## Oscillator
 
