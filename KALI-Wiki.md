@@ -65,16 +65,8 @@ M2: Sharp Time Divider.
 M1 and M2 change delay time independently of the master l/r times other parts of kali use.  
 "Sharp Time Divider" Divides L Time and R Time by a whole number, with no smoothing - note that because of this it has a risk of introducing clicks while it is being adjusted or modulated.
 
-### Water (Warbly Modulated Delay)
-M1:   
-M2:   
-
-
-### Fire (M/S Delay)
-M1: Stereo Width   
-M2: Sharp Time Divider   
-
-L Time and R time become M Time and S Time. This effect works best with stereo inputs.
+### Free & FreePong
+As above, but L Time and R Time are independent.
 
 ## Parvati (Grains)
 
