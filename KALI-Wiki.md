@@ -96,7 +96,19 @@ M2: Multiplier (?)
 
 ### Splat
 M1: Grain Speed (?)   
-M2: Multiplier (?)   
+M2: Multiplier (?)  
+
+### Gramma (Parvati + AM)
+M1: Grain Speed (?)   
+M2: Multiplier (?)  
+
+Gramma is the same algorithm as Parvati above, but one of the control signals used in the algorithm is applied to amplitude as well.
+
+### Grampa (Knives + AM)
+M1: Grain Speed (?)   
+M2: Multiplier (?)  
+
+Grampa is the same algorithm as Knives above, but one of the control signals used in the algorithm is applied to amplitude as well.
 
 ## Kali (Distortion)
 ### Sin
