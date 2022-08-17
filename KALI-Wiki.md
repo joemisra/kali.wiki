@@ -150,7 +150,11 @@ Normally the feedback path only has a FIR cutoff filter in it. If you would like
 Left In -> Basic Delay but Mono -> Left Out -> YOUR FEEDBACK PATH HERE -> Right In -> Wet + Dry -> Right Out
 
 
-### CV Out Modes
+### CV Out
+
+The 6 CV outputs are divided into groups of 3 L and 3 R.
+
+In synchronized modes, left side outputs follow L Time, and right side outputs follow R Time.
 
 For any mode that uses "typical" oscillators, the following shapes are available:
 
@@ -162,6 +166,10 @@ For any mode that uses "typical" oscillators, the following shapes are available
 * Band-limited Triangle
 * Band-limited Saw
 * Band-limited Square
+
+Each can be set to bipolar or unipolar mode.
+
+Each has an independent rate divider, by default the rate matches L Time or R Time (depending on which side).
 
 ## Sync
 
