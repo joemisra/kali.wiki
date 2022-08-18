@@ -1,7 +1,7 @@
 ## Kali is the Boss of Time
 
 Kali does many things, but has two major sections.
-* 32-bit 48000khz Stereo Time Domain FX Processor
+* 32-bit (Float) 48000khz Stereo Time Domain FX Processor
 * 6 x Bipolar 12-bit CV Outs + 2 x Clocks
 
 Initially, the focus for Kali was this: These two sections are synchronized, with options for multiplying/dividing the respective rates relative to the "master" clocks. With this combination, it is possible to quickly produce very complex rhythmic, polyrhythmic, pulsing combinations of a modulated audio source and delay.
