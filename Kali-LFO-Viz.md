@@ -12,7 +12,8 @@ Saw
 
 Ramp
 
-<img width="1061" alt="image" src="https://user-images.githubusercontent.com/326734/188240400-60ebed11-427e-4463-bede-e1cf9a9db17d.png">
+<img width="1062" alt="image" src="https://user-images.githubusercontent.com/326734/188240729-88fccb9f-376a-498c-96a6-44c4858be15d.png">
+
 
 [ ] (Square)
 
@@ -25,6 +26,11 @@ Ptri (Polyblep Tri)
 Psaw (Polyblep Saw)
 
 <img width="1068" alt="image" src="https://user-images.githubusercontent.com/326734/188240590-0d9b0bce-1a84-4686-8b5e-1a2adb9a1463.png">
+
+P[ ] (Polyblep Square)
+
+<img width="1061" alt="image" src="https://user-images.githubusercontent.com/326734/188240834-fd84f43c-c2eb-461f-90f7-438022737149.png">
+
 
 
 S+H (Sample + Hold)
