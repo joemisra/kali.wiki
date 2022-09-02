@@ -62,8 +62,6 @@ Jitter changes the phase of a waveform, so synchronization to the master clock i
 
 <img width="1066" alt="image" src="https://user-images.githubusercontent.com/326734/188241358-34d9a26b-717d-4146-a71c-1bc47bd01e80.png">
 
-<img width="1066" alt="image" src="https://user-images.githubusercontent.com/326734/188241394-6df0af67-86d6-4472-8fac-6bc9de39dc8e.png">
-
 <img width="1070" alt="image" src="https://user-images.githubusercontent.com/326734/188241418-0c5c3b51-1635-4472-9379-fbca3605da0d.png">
 
 <img width="1065" alt="image" src="https://user-images.githubusercontent.com/326734/188241438-f1cdb4ff-b0c0-4a9a-ac82-d1c864509e80.png">
