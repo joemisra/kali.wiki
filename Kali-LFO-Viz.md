@@ -8,6 +8,24 @@ Tri
 
 Saw
 
+<img width="1061" alt="image" src="https://user-images.githubusercontent.com/326734/188240351-1b9d6b1a-816d-4c2b-99ea-e100f6c5045e.png">
+
+Ramp
+
+<img width="1061" alt="image" src="https://user-images.githubusercontent.com/326734/188240400-60ebed11-427e-4463-bede-e1cf9a9db17d.png">
+
+[ ] (Square)
+
+<img width="1069" alt="image" src="https://user-images.githubusercontent.com/326734/188240459-1b3e8e5e-4982-4c3a-930d-37939c560ca3.png">
+
+Ptri (Polyblep Tri)
+
+<img width="1058" alt="image" src="https://user-images.githubusercontent.com/326734/188240517-f9cd2986-5b22-4dd2-ab71-8c44759be54c.png">
+
+Psaw (Polyblep Saw)
+
+<img width="1068" alt="image" src="https://user-images.githubusercontent.com/326734/188240590-0d9b0bce-1a84-4686-8b5e-1a2adb9a1463.png">
+
 
 S+H (Sample + Hold)
 
