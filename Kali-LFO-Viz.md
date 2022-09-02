@@ -68,9 +68,21 @@ Jitter changes the phase of a waveform, so synchronization to the master clock i
 
 <img width="1065" alt="image" src="https://user-images.githubusercontent.com/326734/188241438-f1cdb4ff-b0c0-4a9a-ac82-d1c864509e80.png">
 
+### Osc
 
+Audio rate LFOs, no sync.
 
+### Glacier
 
+Extremely slow LFOs.
+
+### Clocks
+
+Clocks!
+
+### Follow
+
+Follow is a basic envelope follower, tracks the input signal.
 
 
 
