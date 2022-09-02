@@ -1,4 +1,4 @@
-![97B3BC6C-DB97-4075-8A7B-EA67559265D7_1_201_a](https://user-images.githubusercontent.com/326734/188242902-d536d48c-fcb5-445b-9de6-2860ec23cebe.jpeg)
+![image](https://user-images.githubusercontent.com/326734/188243002-2eeb0e70-e826-40f7-a30f-a2e2358cf20f.png)
 
 ## Kali is the Boss of Time
 
