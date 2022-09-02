@@ -1,4 +1,8 @@
-Sync
+## LFOs!
+
+On all of these, the yellow signal is L sync out, to illustrate the synchronization.
+
+### Sync
 
 Sine
 <img width="1054" alt="image" src="https://user-images.githubusercontent.com/326734/188240193-fd2ed762-e864-4e5f-8baa-d9ae1ba04dda.png">
@@ -43,3 +47,30 @@ S+H w/ LFO Adjust at 50%
 
 T+H (Track + Hold)
 <img width="1051" alt="image" src="https://user-images.githubusercontent.com/326734/188239848-f2d7ff68-c6e5-4f93-8ff4-b27bdfd59a8a.png">
+
+Jitter
+
+Jitter changes the phase of a waveform, so synchronization to the master clock is not enforced.
+
+<img width="1065" alt="image" src="https://user-images.githubusercontent.com/326734/188241215-794a4fcf-3541-43be-a1a7-14366c7f3e84.png">
+
+<img width="1063" alt="image" src="https://user-images.githubusercontent.com/326734/188241229-7e66925a-b835-495d-a28f-2fc4c5aa8ee9.png">
+
+<img width="1070" alt="image" src="https://user-images.githubusercontent.com/326734/188241251-e0792cfd-d4c3-4692-be6e-91c3acf6f4bf.png">
+
+<img width="1060" alt="image" src="https://user-images.githubusercontent.com/326734/188241302-3b016ee3-0cea-4626-a182-2dbf1d414809.png">
+
+<img width="1066" alt="image" src="https://user-images.githubusercontent.com/326734/188241358-34d9a26b-717d-4146-a71c-1bc47bd01e80.png">
+
+<img width="1066" alt="image" src="https://user-images.githubusercontent.com/326734/188241394-6df0af67-86d6-4472-8fac-6bc9de39dc8e.png">
+
+<img width="1070" alt="image" src="https://user-images.githubusercontent.com/326734/188241418-0c5c3b51-1635-4472-9379-fbca3605da0d.png">
+
+<img width="1065" alt="image" src="https://user-images.githubusercontent.com/326734/188241438-f1cdb4ff-b0c0-4a9a-ac82-d1c864509e80.png">
+
+
+
+
+
+
+
