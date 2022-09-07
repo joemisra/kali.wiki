@@ -18,7 +18,7 @@ Audio input/output is 48000khz @ 24-bit, internally 32-bit (floating point).
 
 Because of the generous SDRAM on the Daisy Patch Submodule, these delay lines have a maximum time of roughly 150 seconds per channel (we cap it at 10 seconds in most modes as that has proven to be a good generally useful range, but this maximum can be changed).
 
-CV outputs are all 12-bit, and lowpassed to mitigate aliasing. Output range is -7v to 7v, most LFO modes can be toggled between bipolar and unipolar output. * These can run at audio rates, but are pretty lo-fi and crunchy.
+CV outputs are all 12-bit, and lowpassed to mitigate aliasing. Output range is -7v to 7v, most LFO modes can be toggled between bipolar and unipolar output. Currently their sample rate is once per block of audio, or 500hz.
 
 # The Panel
 
