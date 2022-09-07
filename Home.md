@@ -1,12 +1,14 @@
 ![image](https://user-images.githubusercontent.com/326734/188243002-2eeb0e70-e826-40f7-a30f-a2e2358cf20f.png)
 
-## Kali is the Boss of Time
+## Overview
 
-Kali does many things, but has two major sections.
+The core idea for KALI is that complex and musical sonic patterns/beats can be created naturally by combining a modulated audio source with a time-domain (i.e. a delay) effect, **especially if the modulation is synchronized to the effect**.
+
+Kali has two major sections to facilitate this.
 * 32-bit (Float) 48000khz Stereo Time Domain FX Processor
 * 6 x Bipolar 12-bit CV Outs (-7v to 7v) + 2 x Clocks
 
-Initially, the focus for Kali was this: These two sections are synchronized, with options for multiplying/dividing the respective rates relative to the "master" clocks. With this combination, it is possible to quickly produce very complex rhythmic, polyrhythmic, pulsing combinations of a modulated audio source and delay.
+The L and R delay times are the main timebase to which everything else is synchronized; the rates of everything else can be adjusted in multiples of this time, both independently and (with the lfo rate knob) all at once.
 
 ## Specs
 
