@@ -14,7 +14,7 @@ The L and R delay times are the main timebase to which everything else is synchr
 
 Kali is built around an [Electrosmith Daisy Patch Submodule](https://www.electro-smith.com/daisy/patch-sm), an embedded development platform (STM32 H7 @ 480mhz) with a high fidelity PCM3060 codec.
 
-Audio input/output is 48000khz @ 24-bit, internally 32-bit (floating point).
+Audio input/output is 48000khz @ 24-bit, internally 32-bit (floating point). Input gain on PCM3060 itself can be adjusted from -100db to +20db.
 
 Because of the generous SDRAM on the Daisy Patch Submodule, these delay lines have a maximum time of roughly 150 seconds per channel (we cap it at 10 seconds in most modes as that has proven to be a good generally useful range, but this maximum can be changed).
 
