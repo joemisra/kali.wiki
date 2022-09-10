@@ -9,13 +9,6 @@ Kali has two major sections to facilitate this.
 * 6 x Bipolar 12-bit CV Outs (-7v to 7v) + 2 x Clocks
 
 The L and R delay times are the main timebase to which everything else is synchronized; the rates of everything else can be adjusted in multiples of this time, both independently and (with the lfo rate knob) all at once.
-The core idea for KALI is that complex and musical sonic patterns/beats can be created naturally by combining a modulated audio source with a time-domain (i.e. a delay) effect, especially if the modulation is synchronized to the effect.
-
-Kali has two major sections to facilitate this.
-* 32-bit (Float) 48000khz Stereo Time Domain FX Processor
-* 6 x Bipolar 12-bit CV Outs (-7v to 7v) + 2 x Clocks
-
-The L and R delay times are the main timebase to which everything else is synchronized; the rates of everything else can be adjusted in multiples of this time, both independently and (with the lfo rate knob) all at once.
 
 ## Specs
 
