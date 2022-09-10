@@ -27,6 +27,8 @@ Pulse sync out x2
 
 # The Panel
 
+Panel design by nkurence https://nkurence.com/
+
 ## CV Inputs + Knobs
 Kali expects a range of 0v to 5v, you can think of this as 0% to 100% of a parameter's range. Input voltages from -5v to 0v will be flipped to positive voltages. Anything outside of -5v and 5v will be clipped.
 
